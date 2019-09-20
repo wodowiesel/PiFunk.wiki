@@ -1,6 +1,8 @@
 PiFunk-logo
 
-PiFunk Transmitter fpr CB/PMR with FM/AM-Modulation
+PiFunk Transmitter for CB/PMR with FM/AM-Modulation
+
+[PiFunk Pages](https://silicator.github.io/PiFunk/)
 
 Commands:
 

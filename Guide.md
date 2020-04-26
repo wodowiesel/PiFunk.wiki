@@ -1,4 +1,4 @@
-PiFunk-logo
+[PiFunk](https://raw.githubusercontent.com/wodowiesel/PiFunk/master/docs/favicon.ico)
 
 PiFunk Transmitter for CB/PMR with FM/AM-Modulation
 

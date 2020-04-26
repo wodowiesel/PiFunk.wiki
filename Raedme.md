@@ -1,6 +1,6 @@
 # README
 
-![alt text](https://raw.githubusercontent.com/silicator/PiFunk/master/docs/favicon.ico "Logo PiFunk")
+![alt text](https://raw.githubusercontent.com/wodowiesel/PiFunk/master/docs/favicon.ico "Logo PiFunk")
 
 ## PiFunk Radio Transmitter - with FM/AM-Modulation for HAM-Bands
 
@@ -16,7 +16,7 @@ ___
 
 1. Get this program via git or download it:
 
-`git clone https://github.com/silicator/PiFunk`
+`git clone https://www.github.com/wodowiesel/PiFunk`
 
 2. To configure the Pi for modules via menu (I2C, UART etc.): `sudo raspi-config`
 
@@ -318,11 +318,11 @@ ___
 
 14. Additional Guidelines
 
-[GitPage](https://silicator.github.io/PiFunk/)
+[GitPage](https://wodowiesel.github.io/PiFunk/)
 
 [Readme Guideline](README.md)
 
-[Wiki](https://github.com/silicator/PiFunk/wiki)
+[Wiki](https://github.com/wodowiesel/PiFunk/wiki)
 
 [Contribution Guideline](docs/CONTRIBUTING.md)
 

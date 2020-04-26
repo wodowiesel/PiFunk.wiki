@@ -2,7 +2,7 @@ PiFunk-logo
 
 PiFunk Transmitter for CB/PMR with FM/AM-Modulation
 
-[PiFunk Pages](https://silicator.github.io/PiFunk/)
+[PiFunk Pages](https://wodowiesel.github.io/PiFunk/)
 
 Commands:
 
@@ -140,6 +140,6 @@ Morse Code Table
 
 Pi B+ GPIO pinout
 
-(C) 2017-2019 by silicator a.k.a. wiesel (all rights reserved)
+(C) 2017-2019 by wodowiesel (all rights reserved)
 
 Based on pifm
